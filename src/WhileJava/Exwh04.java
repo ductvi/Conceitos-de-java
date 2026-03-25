@@ -1,0 +1,2 @@
+package WhileJava;
+import java.util.Scanner;                          public class Exwh04 {     public static void main(String[] args) {         Scanner sc = new Scanner(System.in);                  int num = 1;         while (num > -1) {             System.out.println("Digite um número (negativo para sair): ");             num = sc.nextInt();         }         System.out.println("Programa encerrado.");         sc.close();     } }

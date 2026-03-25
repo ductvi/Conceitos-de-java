@@ -1,0 +1,2 @@
+package RevisaoConteudo;
+public class if_exemplo6 {     public static void main(String[] args) {         boolean temcarteira = false;          // ! negação, inverte o valor lógico da variável.         if(!temcarteira)         {             System.out.println("Você não tem carteira de motorista!");         } else {             System.out.println("Você tem carteira de motorista!");         }     } }

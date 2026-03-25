@@ -1,0 +1,2 @@
+package WhileJava;
+import java.util.Scanner; public class Exwh07 {     public static void main(String[] args) {         Scanner sc = new Scanner(System.in);         int senha = 1234;          while(true){             System.out.println("Digite a senha: ");             int input = sc.nextInt();             if(input == senha){                 System.out.println("Acesso permitido.");                 break; //Quebra o while e encerra o programa.             } else {                 System.out.println("Acesso negado.");             }         }          sc.close();     } }

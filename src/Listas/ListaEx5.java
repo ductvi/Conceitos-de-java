@@ -1,0 +1,2 @@
+package Listas;
+import java.util.*; import java.util.stream.*;  public class ListaEx5 {     public static void main(String[] args) {         List<Integer> lista = Arrays.asList(1, 2, 2, 3, 4, 4, 5);          List<Integer> semDuplicados = lista.stream()                                            .distinct()                                            .collect(Collectors.toList());          System.out.println(semDuplicados);     } }

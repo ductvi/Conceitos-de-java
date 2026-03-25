@@ -1,0 +1,2 @@
+package WhileJava;
+import java.util.Scanner;  public class Exwh08 {     public static void main(String[] args){         Scanner sc = new Scanner(System.in);         System.out.println("Digite um número");         float n = sc.nextFloat();         int i = 0;          System.out.println("Tabuada do " + n + ":");         while(i != 11 ){             System.out.println(n  + " X " + i + " = " + n*i);             i++;         }         sc.close();     } }

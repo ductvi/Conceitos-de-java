@@ -1,0 +1,2 @@
+package Vetores;
+public class VetorExemplo5 {     public static void main(String[] args) {         //Soma de vetores.         int[] vetor1 = {1,2,3,4,5};         int[] vetor2 = {5,4,3,2,1};          int[] soma = new int[5];          for(int i = 0; i < 5; i++)         {             //Soma cada posição dos dois vetores no laço.             soma[i] = vetor1[i] + vetor2[i];         }          for(int valor : soma)         {             //Mostra cada resultado da soma, "valor" percorre todo o vetor soma e seus resultados.             System.out.println(valor);         }     } }

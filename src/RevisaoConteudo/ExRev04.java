@@ -1,0 +1,2 @@
+package RevisaoConteudo;
+import java.util.Scanner;  public class ExRev04 {     public static void main(String[] args) {         Scanner scan = new Scanner(System.in);        float num = 0.0f;        float soma = 0.0f;        while(num != -1){         System.out.println("Digite um número ('-1' para sair): ");         num = scan.nextFloat();          if(num != -1){             soma += num;         }        }           System.out.println("A soma dos números digitados é: " + soma);         scan.close();     }      }

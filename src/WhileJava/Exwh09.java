@@ -1,0 +1,2 @@
+package WhileJava;
+import java.util.Scanner;  public class Exwh09 {     public static void main(String[] args) {         try (Scanner sc = new Scanner(System.in)) {             System.out.println("Digite um número inteiro: ");             int num = sc.nextInt();             int fatorial = 1;             int i = 1;                          while(i <= num){                 fatorial *= i; //fatorial = fatorial * i                 i++;             }                          System.out.println("O fatorial de " + num + " é: " + fatorial);         }     } }

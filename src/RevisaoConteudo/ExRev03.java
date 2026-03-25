@@ -1,0 +1,2 @@
+package RevisaoConteudo;
+import java.util.Scanner; public class ExRev03 {     public static void main(String[] args){         Scanner sc = new Scanner(System.in);         int i = 1;         double num;         while(i > 0){             System.out.println("Digite um número (negativo para sair).");             num = sc.nextDouble();              if(num < 0){                 System.err.println("Número negativo digitado! Encerrando programa...");                 System.out.println("Programa encerrado.");                 break;             }         }         sc.close();     } }

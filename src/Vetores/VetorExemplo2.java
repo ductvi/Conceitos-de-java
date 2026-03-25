@@ -1,0 +1,2 @@
+package Vetores;
+public class VetorExemplo2 {     public static void main(String[] args) {       int[] original =  {10,20,30,40,50};       int[] copia = new int[5];              for(int i = 0; i < original.length; i++)       {         copia[i] = original[i];       }        // Em cada valor da cópia, imprima na tela.       for (int valor : copia)        {         System.out.println(valor);       }      } }

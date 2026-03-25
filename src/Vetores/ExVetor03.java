@@ -1,0 +1,2 @@
+package Vetores;
+public class ExVetor03 {     public static void main(String[] args) {         int[] num = {10,20,30,40,50,60};          for(int i = 0; i < num.length / 2; i++)         {             int temp = num[i];             num[i] = num[num.length - 1 - i];             num[num.length - 1 - i] = temp;         }          for(int n : num){             System.out.println(n + "");         }     } }
